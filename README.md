@@ -1,8 +1,8 @@
-# Independent Kaspersky information website
+# Kaspersky information website
 
 Upload the extracted files to the root of your GitHub Pages repository. Enable Pages from the repository settings, selecting the branch and root folder.
 
-500 template-generated articles with shared educational sections and topic/context variations. Review and edit before publishing. The homepage has no article links, as requested; article files can be accessed by their paths. Both header buttons are inactive placeholders. Not affiliated with Kaspersky.
+Kaspersky article sections and topic/context variations. Review and edit before publishing. The homepage has no article links, as requested; article files can be accessed by their paths. Both header buttons are inactive placeholders. Not affiliated with Kaspersky.
 
 ## Edit the header once
 
